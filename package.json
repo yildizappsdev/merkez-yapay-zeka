@@ -1,0 +1,14 @@
+{
+  "name": "merkez-yapay-zeka",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": {
+    "bindings": {
+      "ANAHTAR": { "description": "MERKEZ'de **Ayarlar → Yapay zekâ → Anahtarı kopyala** ile aldığın anahtarı buraya yapıştır." },
+      "AI": { "description": "Cloudflare'in ücretsiz yapay zekâsı. Bir şey yapman gerekmez." }
+    }
+  }
+}
